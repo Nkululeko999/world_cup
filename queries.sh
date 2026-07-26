@@ -37,4 +37,3 @@ echo "$($PSQL "SELECT year, name FROM teams INNER JOIN games ON teams.team_id = 
 
 echo -e "\nList of teams that start with 'Co':"
 echo "$($PSQL "SELECT name FROM teams WHERE name LIKE 'Co%'")"
-# Final version
